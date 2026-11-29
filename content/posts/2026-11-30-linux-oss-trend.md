@@ -66,7 +66,7 @@ systemd-networkd と networkctl は、1つの multi-call バイナリにまと�
 
 ## 3. Linux Mint 27 "Adrien" Beta
 
-Linux Mint は、27 "Adrien" の Beta を公開しました。告知は Linux Mint のブログの「Linux Mint 27 "Adrien" – BETA Release」で、日付の表記は11月27日です。[リリースノート](https://www.linuxmint.com/rel_adrien.php)によると、LTS で、サポートは2031年4月までです。[What's New](https://www.linuxmint.com/rel_adrien_whatsnew.php)は、Linux カーネル 7.0 と "Ubuntu Resolute package base" と書いています。Resolute は、Ubuntu 26.04 LTS のコードネームです。デスクトップは Cinnamon 6.8 です。
+Linux Mint は、27 "Adrien" の Beta を公開しました。告知は Linux Mint のブログの[Linux Mint 27 "Adrien" – BETA Release](https://blog.linuxmint.com/?p=5120)で、日付の表記は11月27日です。[リリースノート](https://www.linuxmint.com/rel_adrien.php)によると、LTS で、サポートは2031年4月までです。[What's New](https://www.linuxmint.com/rel_adrien_whatsnew.php)は、Linux カーネル 7.0 と "Ubuntu Resolute package base" と書いています。Resolute は、Ubuntu 26.04 LTS のコードネームです。デスクトップは Cinnamon 6.8 です。
 
 Wayland について、What's New の Cinnamon 6.8 の節は、"Wayland is now fully supported" と書き、3D アクセラレーション、HiDPI、分数スケーリング、キーボード配列、入力メソッド（IBus と Fcitx5）、タッチパッドとタッチスクリーンのジェスチャーなどを挙げています。同じブログの7月8日付の Monthly News（題は「Monthly News – June 2026」）は、Wayland を実験的とは見なさなくなる、と予告していました。
 
@@ -138,6 +138,7 @@ KEV の GeoServer の登録は、過去にも CVE-2024-36401（2024年7月15日�
 - [NVD: CVE-2026-99362](https://nvd.nist.gov/vuln/detail/CVE-2026-99362)
 - [Red Hat: CVE-2026-99362](https://access.redhat.com/security/cve/CVE-2026-99362)
 - [systemd v263-rc1 の NEWS](https://github.com/systemd/systemd/blob/v263-rc1/NEWS)
+- [Linux Mint 27 "Adrien" – BETA Release（Linux Mint のブログ）](https://blog.linuxmint.com/?p=5120)
 - [Linux Mint 27 のリリースノート](https://www.linuxmint.com/rel_adrien.php)
 - [What's New in Linux Mint 27](https://www.linuxmint.com/rel_adrien_whatsnew.php)
 - [Rust 1.100.1 の告知](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)
